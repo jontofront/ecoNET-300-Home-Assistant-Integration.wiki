@@ -4,4 +4,6 @@ Welcome to the ecoNET-300-Home-Assistant-Integration wiki!
 
 [HA](https://github.com/home-assistant/core/blob/master/homeassistant/components/sensor/const.py)
 
+[HA constants](https://github.com/home-assistant/core/blob/2023.11.3/homeassistant/const.py#L598)
+
 [dev link](https://developers.home-assistant.io/docs/development_index)
