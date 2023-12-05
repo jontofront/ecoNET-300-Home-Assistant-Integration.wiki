@@ -7,3 +7,5 @@ Welcome to the ecoNET-300-Home-Assistant-Integration wiki!
 [HA constants](https://github.com/home-assistant/core/blob/2023.11.3/homeassistant/const.py#L598)
 
 [dev link](https://developers.home-assistant.io/docs/development_index)
+
+https://gist.github.com/denpamusic/6cbe2af44ee02eb22a001b7543438928
